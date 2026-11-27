@@ -1,0 +1,45 @@
+{
+  "dataset": "synthetic color smoke test",
+  "mode": "cnn",
+  "pretrained": false,
+  "trainable_parameters": 5187,
+  "training_seconds": 0.0998842000001332,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.0675265391667683,
+      "val_accuracy": 0.6666666666666666
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.9741460283597311,
+      "val_accuracy": 1.0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.8615420659383138,
+      "val_accuracy": 1.0
+    }
+  ],
+  "test": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "confusion_matrix": [
+      [
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        0
+      ],
+      [
+        0,
+        0,
+        8
+      ]
+    ]
+  }
+}

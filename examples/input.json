@@ -1,0 +1,6 @@
+{
+  "mode": "cnn",
+  "pretrained": false,
+  "epochs": 3,
+  "learning_rate": 0.003
+}
